@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "Sociology in Stereo"
-permalink: /soundtrack/
+permalink: /Stereo/
 author_profile: false
 description: "Four semesters of Intro to Sociology, one song at a time. Explore what 438 different songs reveal about taste, gender, mood, and the weather."
 ---
