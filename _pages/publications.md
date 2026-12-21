@@ -10,13 +10,6 @@ author_profile: true
 }
 </style>
 
-## Featured
-
-**Saber Khani** and Mohammad Ali Kadivar. 2023. "Sanctuaries or Battlegrounds? State Penetration in Places of Worship, University Campuses, and State Bureaucracy for Pro-Government Mobilization: Evidence from Iran (2015–2019)." _Comparative Political Studies_ 57(10):1668-1702.
-([link](https://journals.sagepub.com/doi/10.1177/00104140231194914))
-
-**Saber Khani**. "Drilling and Dissent: Oil, Corruption, and Contention, Evidence from a Multilevel Cross-National Analysis, 2005–2019." Revise and resubmit at _Social Problems_.
-
 ## Peer-Reviewed Publications
 
 Jalal Ferati\*, **Saber Khani**, and Akash Chopra\*. 2026. "From Presence to Prominence: Institutional Pathways and Women's Appointments to Cabinets Across Regimes." _Perspectives on Politics_. Forthcoming.

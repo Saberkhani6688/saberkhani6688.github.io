@@ -15,4 +15,4 @@ Methodologically, I use computational text analysis, geospatial modeling, survey
 
 My research has been published in *Comparative Political Studies*, *The Journals of Gerontology: Series B*, *Alzheimer Disease & Associated Disorders*, and *Research on Aging*. A paper on women's cabinet appointments is forthcoming at *Perspectives on Politics*. Two papers are at the revise-and-resubmit stage, at *Social Problems* and *Social Forces*. Four more are under review, one each at *Environmental Sociology* and *Sociology of Development* and two at *Social Forces*. My policy analyses have appeared in *Foreign Affairs* and *Middle East Report Online (MERIP)*.
 
-My full CV is [here](/cv/), or you can download the [PDF](/files/Khani_CV.pdf) (last updated May 2026).
+Please find my full CV [here](/files/Khani_CV.pdf) (last updated May 2026).
