@@ -1,18 +1,18 @@
 main:
   - title: "Research"
     url: /research/
-    
+
   - title: "Publications"
     url: /publications/
-    
+
   - title: "Datasets"
     url: /datasets/
-    
+
   - title: "Teaching"
     url: /teaching/
-    
+
+  - title: "Soundtrack"
+    url: /soundtrack/
+
   - title: "Contact"
     url: /contact/
-  
-   - title: "Stereo"
-    url: /soundtrack/
