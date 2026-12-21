@@ -14,18 +14,9 @@ My work asks how contentious politics emerge when state institutions, oil compan
 Methodologically, I use computational text analysis, geospatial modeling, survey experiments, regression analysis, and comparative-historical analysis to study sociopolitical and contentious dynamics. I have designed and implemented two original surveys in Iraq, built a dataset of more than 12,000 oil-related protests across 180 countries, and constructed original datasets on state-led mobilization in Iran.
 
 My work has been **published** in *Comparative Political Studies*, *The Journals of Gerontology: Series B*, *Alzheimer Disease & Associated Disorders*, and *Research on Aging*.
-{: style="text-indent: 2em; margin: 0;"}
-
 One paper is **accepted and forthcoming** at *Perspectives on Politics*.
-{: style="text-indent: 2em; margin: 0;"}
-
 Two papers are at the **revise-and-resubmit** stage, one at *Social Problems* and one at *Social Forces*.
-{: style="text-indent: 2em; margin: 0;"}
-
 Four papers are **under review** at *Environmental Sociology*, *Sociology of Development*, and *Social Forces* (two papers).
-{: style="text-indent: 2em; margin: 0;"}
-
 My policy analyses have appeared in *Foreign Affairs* and *Middle East Report Online (MERIP)*.
-{: style="text-indent: 2em;"}
 
 Please find my full CV [here](/files/Khani_CV.pdf) (last updated December 2026).
